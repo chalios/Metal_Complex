@@ -84,7 +84,12 @@ final class GPU {
                                  encoding: .utf8)
         let shaders = try String(contentsOf: dir.appendingPathComponent("Fractals.metal"),
                                  encoding: .utf8)
-        return shaders.replacingOccurrences(of: "#include \"Complex.h\"", with: header)
+        // Replace only the first occurrence (the real directive), nothing else.
+        let directive = "#include \"Complex.h\""
+        guard let range = shaders.range(of: directive) else {
+            throw DemoError.resourceMissing("include directive for Complex.h in Fractals.metal")
+        }
+        return shaders.replacingCharacters(in: range, with: header)
     }
 
     func pipeline(_ functionName: String) throws -> MTLComputePipelineState {

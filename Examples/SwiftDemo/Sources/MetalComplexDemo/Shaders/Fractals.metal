@@ -1,8 +1,8 @@
 // Fractals.metal — demo kernels for MetalComplex
 //
-// NOTE: the Swift side replaces the `#include "Complex.h"` line below with the
-// content of Complex.h before compiling at runtime. In a regular Xcode project
-// the include works as-is.
+// NOTE: when compiling at runtime, the Swift side inlines the content of
+// Complex.h in place of the first include directive of this file.
+// In a regular Xcode project the include works as-is.
 
 #include <metal_stdlib>
 #include "Complex.h"
