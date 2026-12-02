@@ -255,6 +255,3 @@ Les issues et pull requests sont les bienvenues. Pour un bug de compilation, mer
 - la plateforme cible (macOS, iOS, tvOS, visionOS) et la version de MSL ;
 - le message d'erreur complet du compilateur Metal.
 
-## Licence
-
-À définir par l'auteur (MIT est un choix courant pour ce type de bibliothèque). Ajoutez un fichier `LICENSE` à la racine du dépôt et remplacez cette section.

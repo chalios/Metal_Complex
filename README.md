@@ -255,6 +255,3 @@ Issues and pull requests are welcome. For a compilation bug, please include:
 - the target platform (macOS, iOS, tvOS, visionOS) and the MSL version;
 - the full error message from the Metal compiler.
 
-## License
-
-To be defined by the author (MIT is a common choice for this kind of library). Add a `LICENSE` file at the root of the repository and replace this section.
